@@ -67,7 +67,7 @@
 
 <header>
   <h1>Política de Privacidade</h1>
-  <p>Quita — Gestão e Quitação de Dívidas &nbsp;|&nbsp; Última atualização: 9 de junho de 2026</p>
+  <p>Quita — Gestão e Quitação de Dívidas &nbsp;|&nbsp; Última atualização: 15 de outubro de 2026</p>
 </header>
 
 <main>
@@ -80,9 +80,9 @@
     <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>.
   </p>
   <div class="highlight">
-    O Quita foi projetado com <strong>privacidade em primeiro lugar</strong>: seus dados financeiros
-    ficam armazenados exclusivamente no seu dispositivo e <em>nunca</em> são enviados para servidores
-    da StarqNet.
+    O Quita foi projetado com <strong>privacidade em primeiro lugar</strong>: suas dívidas ficam
+    armazenadas, criptografadas, no seu dispositivo. Os dados só saem dele quando você usa os recursos
+    de inteligência artificial — e apenas com a sua autorização, que você pode retirar a qualquer momento.
   </div>
 
   <h2>2. Dados Coletados e Finalidade</h2>
@@ -90,8 +90,9 @@
   <p><span class="badge">Local</span><strong>Informações de dívidas</strong></p>
   <p>
     Valores, credores, datas de vencimento e histórico de pagamentos são armazenados
-    localmente no seu dispositivo usando banco de dados criptografado (Hive).
-    Esses dados nunca são transmitidos para servidores externos da StarqNet.
+    localmente no seu dispositivo, em banco de dados criptografado (AES-256). Esses dados não são
+    enviados para a StarqNet, exceto o necessário para gerar um texto quando você usa a inteligência
+    artificial (veja abaixo).
   </p>
 
   <p><span class="badge">Local</span><strong>Digitalização de faturas (OCR)</strong></p>
@@ -103,9 +104,15 @@
 
   <p><span class="badge">Terceiro</span><strong>Consultas à Inteligência Artificial</strong></p>
   <p>
-    Ao usar recursos de IA (scripts de negociação, análise financeira), as perguntas são
-    enviadas à <strong>Google Gemini API</strong>. Apenas o texto da pergunta é transmitido —
-    sem identificação pessoal, sem dados bancários. Consulte a
+    Ao usar recursos de IA (carta de negociação, script de ligação, mensagem ao credor), o aplicativo
+    pede sua <strong>autorização</strong> e então envia, para gerar o texto: o <strong>nome do credor</strong>,
+    o <strong>tipo e o saldo da dívida</strong>, os <strong>dias de atraso</strong> e, na carta, o <strong>seu nome</strong>.
+    Não enviamos CPF, e-mail, telefone, dados bancários nem imagens de faturas.
+    O pedido passa por um servidor intermediário da StarqNet (hospedado na Cloudflare), usado apenas
+    para validar seu plano e aplicar limites de uso, e é encaminhado à <strong>Google Gemini API</strong>.
+    A StarqNet <strong>não armazena</strong> o conteúdo dos pedidos nem das respostas; guardamos somente
+    contadores de uso associados a um identificador anônimo. Você pode retirar a autorização em
+    Perfil → "Enviar dados à IA". Consulte a
     <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>.
   </p>
 
@@ -120,17 +127,19 @@
 
   <p><span class="badge">Local</span><strong>Preferências do aplicativo</strong></p>
   <p>
-    Configurações como tema, notificações e preferências de plano são salvas localmente
-    usando Flutter Secure Storage. Nenhum dado de preferência é sincronizado com servidores.
+    Configurações como tema e a sua autorização para a IA são salvas localmente, no mesmo banco
+    criptografado. A chave de criptografia fica no armazenamento seguro do sistema (Keychain no iOS,
+    Keystore no Android). Nenhuma preferência é sincronizada com servidores.
   </p>
 
   <h2>3. Dados que NÃO coletamos</h2>
   <ul>
     <li>Não exigimos cadastro, login ou e-mail</li>
-    <li>Não coletamos nome, CPF, endereço ou dados bancários</li>
+    <li>Não coletamos CPF, endereço nem dados bancários</li>
+    <li>Não guardamos seu nome nem suas dívidas em servidores — eles só passam pelo servidor intermediário quando você usa a IA, sem armazenamento</li>
     <li>Não rastreamos localização geográfica</li>
-    <li>Não exibimos anúncios (planos Pro e Premium)</li>
-    <li>Não armazenamos dados em servidores da StarqNet</li>
+    <li>Não exibimos anúncios</li>
+    <li>Não vendemos dados nem os usamos para publicidade</li>
   </ul>
 
   <h2>4. Compartilhamento de Dados</h2>
@@ -142,6 +151,7 @@
 
   <h2>5. Serviços de Terceiros</h2>
   <ul>
+    <li><strong>Cloudflare</strong> — Servidor intermediário da IA (não armazena conteúdo) — <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Política</a></li>
     <li><strong>Google Gemini API</strong> — Recursos de IA — <a href="https://policies.google.com/privacy" target="_blank">Política</a></li>
     <li><strong>Google ML Kit</strong> — OCR on-device — <a href="https://developers.google.com/ml-kit/terms" target="_blank">Termos</a></li>
     <li><strong>RevenueCat</strong> — Assinaturas — <a href="https://www.revenuecat.com/privacy" target="_blank">Política</a></li>
@@ -151,7 +161,7 @@
   <h2>6. Segurança dos Dados</h2>
   <p>
     Os dados armazenados localmente são protegidos com criptografia AES-256 via Hive.
-    O acesso ao banco de dados requer autenticação do dispositivo (PIN, biometria).
+    Recomendamos manter o bloqueio de tela do seu aparelho ativado.
     A StarqNet adota as melhores práticas de segurança no desenvolvimento do aplicativo.
   </p>
 
@@ -162,7 +172,7 @@
   <ul>
     <li><strong>Exclusão de dívidas:</strong> disponível dentro do aplicativo</li>
     <li><strong>Exclusão completa:</strong> desinstale o aplicativo para apagar todos os dados</li>
-    <li><strong>Exportação:</strong> exporte seu plano em PDF a qualquer momento</li>
+    <li><strong>Exportação:</strong> a carta de negociação pode ser exportada em PDF (plano Pro)</li>
   </ul>
 
   <h2>8. Privacidade de Menores</h2>
