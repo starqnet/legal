@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — PetSense</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    header {
+      background: #B4530F;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; font-weight: 700; }
+    header p  { font-size: 14px; margin-top: 6px; opacity: .85; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #B4530F;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #FFE0D0;
+    }
+    p  { margin-bottom: 14px; font-size: 15px; }
+    ul { margin: 8px 0 14px 20px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    .badge {
+      display: inline-block;
+      background: #FFE0D0;
+      color: #C73F00;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-right: 6px;
+    }
+    .highlight {
+      background: #FFF5F0;
+      border-left: 4px solid #B4530F;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin: 16px 0;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+      padding: 24px;
+      border-top: 1px solid #eee;
+    }
+    a { color: #B4530F; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Política de Privacidade</h1>
+  <p>PetSense: Entenda seu Pet &nbsp;|&nbsp; Última atualização: 26 de novembro de 2026</p>
+</header>
+<main>
+  <h2>1. Apresentação</h2>
+  <p>O aplicativo PetSense é desenvolvido e mantido pela StarqNet (STARQ NET LTDA, CNPJ 18.805.490/0001-69).
+  Esta Política explica quais dados o app usa, para quê, e como você controla isso, em conformidade com a
+  <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</a>.</p>
+  <div class="highlight">
+    <p><strong>Em resumo:</strong> o PetSense não tem cadastro nem login. Os dados dos seus pets ficam no seu aparelho.
+    Para ler a linguagem corporal, a foto do pet é enviada ao nosso servidor <strong>só com a sua autorização</strong>,
+    analisada por inteligência artificial e <strong>não fica guardada</strong>. Não exibimos anúncios e não vendemos dados.</p>
+  </div>
+
+  <h2>2. Dados usados e finalidade</h2>
+  <p><span class="badge">Local</span><strong>Perfil dos pets e histórico</strong><br>
+  Nome, espécie, raça, idade, sexo, peso, personalidade, condições de saúde que você informar, fotos e o histórico de
+  análises ficam armazenados somente no seu aparelho. Não temos cópia desses dados.</p>
+
+  <p><span class="badge">Servidor</span><strong>Foto para a leitura da linguagem corporal</strong><br>
+  Na primeira análise, o app pede a sua autorização. Com ela, a foto escolhida é <strong>reduzida e perde os metadados
+  do arquivo</strong> (como localização GPS, modelo do aparelho e data) antes de sair do celular. Ela passa por um
+  servidor intermediário da StarqNet (hospedado na Cloudflare) e é analisada por um modelo de inteligência artificial
+  (Claude, da Anthropic), que devolve apenas os sinais observados (orelhas, cauda, postura, boca, olhar).
+  <strong>A StarqNet não grava a foto</strong> nem a resposta. Você pode retirar a autorização em
+  Perfil → Configurações → "Enviar a foto para análise" (sem ela, não é possível fazer novas análises).</p>
+
+  <p><span class="badge">Servidor</span><strong>Texto da análise</strong><br>
+  Para escrever a explicação em linguagem simples, o app envia ao mesmo servidor: o nome do pet, espécie, raça, idade,
+  traços de personalidade e condições de saúde informados por você, os sinais observados e a emoção provável calculada
+  no aparelho. Não enviamos fotos nesse passo, nem nome, e-mail ou telefone seus. O conteúdo não é gravado pela StarqNet.</p>
+
+  <p><span class="badge">Servidor</span><strong>Identificador anônimo de instalação</strong><br>
+  Um código aleatório criado pelo app (não é o seu nome, e-mail nem o identificador de publicidade) acompanha os pedidos
+  para aplicar limites de uso e evitar abuso. O servidor guarda apenas contadores associados a esse código, por até 36 horas.
+  O endereço IP da conexão também é usado, por até 2 horas, só para barrar excesso de pedidos.</p>
+
+  <p><span class="badge">Terceiro</span><strong>Inteligência artificial (Anthropic)</strong><br>
+  A Anthropic processa a foto e os dados acima só para gerar a resposta. Segundo a
+  <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention">documentação da Anthropic</a>,
+  o conteúdo enviado pela API não é guardado por padrão e não é usado para treinar modelos sem permissão expressa;
+  pode ser retido quando a lei exigir ou quando os sistemas automáticos de segurança sinalizarem uso indevido.
+  Consulte também a <a href="https://www.anthropic.com/legal/privacy">Política de Privacidade da Anthropic</a>.</p>
+
+  <p><span class="badge">Terceiro</span><strong>Assinatura PetSense Pro</strong><br>
+  As compras são processadas pela <a href="https://www.apple.com/br/legal/privacy/">App Store</a> (iPhone) ou pelo
+  <a href="https://policies.google.com/privacy">Google Play</a> (Android) e gerenciadas pelo
+  <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, que associa um identificador anônimo ao histórico de
+  compras para liberar o Pro. A StarqNet não tem acesso aos dados do seu cartão.</p>
+
+  <p><span class="badge">Local</span><strong>Câmera e galeria</strong><br>
+  A câmera é pedida só ao abrir a tela de captura. Da galeria, o app lê apenas a foto que você escolher.</p>
+
+  <h2>3. Dados que NÃO coletamos</h2>
+  <ul>
+    <li>Não exigimos cadastro, login, e-mail ou telefone</li>
+    <li>Não guardamos as fotos no servidor</li>
+    <li>Não usamos sua localização (ela é removida da foto antes do envio)</li>
+    <li>Não exibimos anúncios e não usamos o identificador de publicidade</li>
+    <li>Não vendemos dados nem os usamos para publicidade ou rastreamento</li>
+  </ul>
+
+  <h2>4. Compartilhamento</h2>
+  <p>A StarqNet não vende, aluga ou compartilha dados pessoais, exceto com os prestadores estritamente necessários
+  para o funcionamento descrito acima (Cloudflare, Anthropic, RevenueCat, Apple e Google), ou quando a lei exigir.</p>
+
+  <h2>5. Serviços de terceiros</h2>
+  <ul>
+    <li><strong>Cloudflare</strong> — servidor intermediário (não grava o conteúdo) — <a href="https://www.cloudflare.com/privacypolicy/">Política</a></li>
+    <li><strong>Anthropic (Claude)</strong> — leitura da foto e texto da análise — <a href="https://www.anthropic.com/legal/privacy">Política</a></li>
+    <li><strong>RevenueCat</strong> — gestão da assinatura — <a href="https://www.revenuecat.com/privacy">Política</a></li>
+    <li><strong>App Store / Google Play</strong> — pagamentos — <a href="https://www.apple.com/br/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy">Google</a></li>
+  </ul>
+
+  <h2>6. Segurança</h2>
+  <p>A comunicação com o servidor usa conexão criptografada (HTTPS). O servidor aceita apenas os campos previstos,
+  não registra o conteúdo em logs e aplica limites de uso. Recomendamos manter o bloqueio de tela do aparelho ativado.</p>
+
+  <h2>7. Retenção e exclusão</h2>
+  <ul>
+    <li>Fotos e textos: não são gravados pela StarqNet; ficam só no seu aparelho.</li>
+    <li>Contadores de uso no servidor: apagados automaticamente em até 36 horas (os ligados ao endereço IP, em até 2 horas).</li>
+    <li>Dados do app: apague um pet ou uma análise dentro do app, ou desinstale o aplicativo para remover tudo do aparelho.</li>
+    <li>Assinatura: o histórico de compras segue as regras da loja e do RevenueCat.</li>
+  </ul>
+
+  <h2>8. Crianças e adolescentes</h2>
+  <p>O PetSense não é direcionado a menores de 13 anos e não coleta conscientemente dados de crianças.
+  Menores de 18 anos devem usar o app e contratar a assinatura com autorização dos pais ou responsáveis.</p>
+
+  <h2>9. Seus direitos (LGPD)</h2>
+  <p>Você pode confirmar a existência de tratamento, acessar, corrigir, pedir a eliminação de dados e revogar o
+  consentimento a qualquer momento. Como os dados ficam no seu aparelho, você já os controla diretamente; para dúvidas
+  ou pedidos, fale com a gente.</p>
+
+  <h2>10. Contato</h2>
+  <p>STARQ NET LTDA<br>
+  E-mail: <a href="mailto:privacidade@starqnet.com.br">privacidade@starqnet.com.br</a><br>
+  Suporte: <a href="https://suporte.starqnet.com.br/">suporte.starqnet.com.br</a><br>
+  Site: <a href="https://starqnet.com.br">starqnet.com.br</a></p>
+
+  <h2>11. Alterações</h2>
+  <p>Esta Política pode ser atualizada. Mudanças importantes serão avisadas no app ou nesta página, com a data no topo.</p>
+</main>
+<footer>
+  &copy; 2026 StarqNet — Todos os direitos reservados &nbsp;|&nbsp;
+  PetSense v1.0 &nbsp;|&nbsp; <a href="petsense-termos.html">Termos de Uso</a>
+</footer>
+</body>
+</html>
