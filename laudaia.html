@@ -77,9 +77,9 @@
     <div class="highlight">
       <p><strong>Em resumo:</strong> o LaudaIA não tem cadastro nem login. As fotos dos seus laudos, o histórico e o
       seu perfil ficam <strong>só no seu aparelho</strong>, criptografados. A foto é lida no próprio celular e
-      <strong>nunca é enviada</strong>. Para gerar a explicação, enviamos <strong>apenas o texto do laudo</strong>, sem
-      nome, CPF, telefone, e-mail e endereço (o app oculta esses dados antes), e só depois da sua autorização. Não
-      exibimos anúncios e não vendemos dados.</p>
+      <strong>nunca é enviada</strong>. Para gerar a explicação, enviamos <strong>apenas o texto do laudo</strong>, e só
+      depois da sua autorização. Antes do envio, o app tenta ocultar nome, CPF, telefone, e-mail e endereço, e você
+      confere o texto. O seu perfil nunca é enviado. Não exibimos anúncios e não vendemos dados.</p>
     </div>
 
     <h2>2. Dados usados e finalidade</h2>
@@ -89,13 +89,15 @@
 
     <p><span class="badge">Local</span><strong>Histórico e perfil de saúde (dados sensíveis)</strong><br>
     O texto lido de cada laudo, as explicações, os favoritos e o perfil opcional (nome, idade, sexo, condições de
-    saúde, medicamentos e alergias) ficam guardados criptografados no aparelho.</p>
+    saúde, medicamentos, alergias e dados do médico) ficam guardados criptografados no aparelho. O perfil é só uma
+    anotação sua: <strong>nunca é enviado</strong> e não é usado para gerar a explicação.</p>
 
     <p><span class="badge">Enviado</span><strong>Texto do laudo, para gerar a explicação</strong><br>
-    Quando você pede a explicação, uma cópia do texto lido, já <strong>sem nome, CPF, RG, telefone, e-mail e
-    endereço</strong>, vai por conexão criptografada ao servidor do LaudaIA, que a repassa à Anthropic (provedor de
-    inteligência artificial) apenas para gerar a resposta. Se você deixar ligada a opção "Usar meu perfil de saúde nas
-    explicações", vão junto só a idade, o sexo, as condições de saúde e os medicamentos — <strong>nunca o nome</strong>.
+    Quando você pede a explicação, uma cópia do texto lido vai por conexão criptografada ao servidor do LaudaIA, que a
+    repassa à Anthropic (provedor de inteligência artificial) apenas para gerar a resposta. Antes do envio, o app tenta
+    ocultar nome, CPF, RG, telefone, e-mail e endereço; a busca é automática e pode deixar algo passar, por isso você
+    confere e corrige o texto na tela de revisão. Só vão o texto do laudo e o tipo de exame: <strong>o perfil nunca é
+    enviado</strong>.
     Base legal: o seu consentimento específico, pedido no app antes do primeiro envio (LGPD, art. 11, I), que você pode
     revogar a qualquer momento em Configurações. <strong>O servidor do LaudaIA não registra o texto dos laudos nem as
     respostas.</strong></p>
