@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — MultiFlow</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    header {
+      background: #166534;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; font-weight: 700; }
+    header p  { font-size: 14px; margin-top: 6px; opacity: .85; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #166534;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #DCFCE7;
+    }
+    p  { margin-bottom: 14px; font-size: 15px; }
+    ul { margin: 8px 0 14px 20px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    .badge {
+      display: inline-block;
+      background: #DCFCE7;
+      color: #166534;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-right: 6px;
+    }
+    .highlight {
+      background: #F0FDF4;
+      border-left: 4px solid #166534;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin: 16px 0;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+      padding: 24px;
+      border-top: 1px solid #eee;
+    }
+    a { color: #166534; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Política de Privacidade</h1>
+  <p>MultiFlow: Ganhos e MEI &nbsp;|&nbsp; Última atualização: 7 de dezembro de 2026</p>
+</header>
+<main>
+  <h2>1. Apresentação</h2>
+  <p>O aplicativo MultiFlow é desenvolvido e mantido pela StarqNet (STARQ NET LTDA, CNPJ 18.805.490/0001-69).
+  Esta Política explica quais dados o app usa, para quê, e como você controla isso, em conformidade com a
+  <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</a>.</p>
+  <div class="highlight">
+    <p><strong>Em resumo:</strong> o MultiFlow não tem cadastro nem login. Seus lançamentos, despesas, clientes, metas e
+    o seu regime tributário ficam <strong>só no seu aparelho</strong>, criptografados. A foto do comprovante é lida no
+    próprio celular e <strong>não é enviada a nenhum servidor</strong>. Não exibimos anúncios, não vendemos dados e não há
+    compras no app.</p>
+  </div>
+
+  <h2>2. Dados usados e finalidade</h2>
+  <p><span class="badge">Local</span><strong>Perfil</strong><br>
+  Nome, profissão, e-mail (opcional) e tempo de experiência, informados no primeiro uso para personalizar o app. Ficam
+  guardados criptografados no aparelho e não são enviados a ninguém.</p>
+
+  <p><span class="badge">Local</span><strong>Dados financeiros</strong><br>
+  Lançamentos de receita (valor, plataforma, data, horas trabalhadas, descrição), despesas, metas, sessões de trabalho e
+  regime tributário. Servem para os painéis, o cálculo de R$/hora, as metas e as estimativas de imposto, feitos no próprio
+  aparelho.</p>
+
+  <p><span class="badge">Local</span><strong>Clientes</strong><br>
+  Se você cadastrar clientes, os dados que informar (nome, contato, e-mail, telefone, CPF/CNPJ, observações) ficam só no
+  aparelho, para mostrar quanto cada cliente pagou. Você é o responsável por ter permissão para guardar esses dados.</p>
+
+  <p><span class="badge">Local</span><strong>Câmera, fotos e arquivos</strong><br>
+  A câmera é usada só quando você escolhe fotografar um comprovante ou uma nota fiscal. Da galeria e dos arquivos, o app
+  lê apenas o que você escolher (foto ou planilha CSV). A leitura do texto é feita no próprio aparelho; a foto não é
+  enviada a nenhum servidor.</p>
+
+  <p><span class="badge">Local</span><strong>Lembretes</strong><br>
+  Os avisos de vencimento do DAS e do DARF, da meta da semana e do teto do MEI são notificações locais, agendadas no
+  próprio aparelho. Nada vem de um servidor.</p>
+
+  <p><span class="badge">Enviado</span><strong>Cotação de moedas</strong><br>
+  Quando você usa uma plataforma que paga em dólar ou euro, o app consulta a cotação do dia no serviço público
+  <a href="https://docs.awesomeapi.com.br/">AwesomeAPI</a>. A consulta não leva nenhum dado seu; como em qualquer acesso à
+  internet, o serviço vê o endereço IP da sua conexão.</p>
+
+  <p><span class="badge">Enviado</span><strong>Diagnóstico técnico do leitor de texto (Google ML Kit)</strong><br>
+  O componente do Google que lê o texto dos comprovantes envia informações técnicas, como modelo e versão do sistema,
+  nome e versão do app, um identificador por instalação, métricas de desempenho e códigos de erro, para o Google manter
+  o componente funcionando. Isso não inclui suas fotos nem seus dados financeiros.</p>
+
+  <p><span class="badge">Você decide</span><strong>Relatórios e backup</strong><br>
+  Relatórios em PDF e o backup em JSON são gerados no aparelho e só saem dele quando você mesmo os compartilha (por
+  exemplo, com o seu contador).</p>
+
+  <h2>3. Dados que NÃO coletamos</h2>
+  <ul>
+    <li>Não existe conta: não pedimos senha e não guardamos nada em servidor nosso.</li>
+    <li>Não acessamos sua conta bancária nem as contas das plataformas onde você trabalha.</li>
+    <li>Não usamos localização, contatos nem microfone.</li>
+    <li>Não há anúncios, rastreamento entre apps nem venda de dados.</li>
+  </ul>
+
+  <h2>4. Compartilhamento</h2>
+  <p>A StarqNet não vende, aluga ou compartilha dados pessoais, exceto com os prestadores estritamente necessários para
+  o funcionamento descrito acima (Google e AwesomeAPI), ou quando a lei exigir.</p>
+
+  <h2>5. Serviços de terceiros</h2>
+  <ul>
+    <li><strong>Google ML Kit</strong> — leitura do texto no aparelho —
+      <a href="https://developers.google.com/ml-kit/terms">Termos</a> ·
+      <a href="https://developers.google.com/ml-kit/android-data-disclosure">Divulgação de dados</a></li>
+    <li><strong>AwesomeAPI</strong> — cotação de moedas (sem dado pessoal) —
+      <a href="https://docs.awesomeapi.com.br/">Site</a></li>
+  </ul>
+
+  <h2>6. Segurança</h2>
+  <p>Os dados do app ficam criptografados no aparelho (AES-256), com a chave guardada no armazenamento seguro do sistema
+  (Keychain no iPhone, Keystore no Android). As comunicações com terceiros usam conexão criptografada (HTTPS).
+  Recomendamos manter o bloqueio de tela do aparelho ativado.</p>
+
+  <h2>7. Retenção e exclusão</h2>
+  <p>Apague tudo em Perfil → Configurações → <strong>Apagar todos os meus dados</strong>, ou desinstale o aplicativo.
+  Como os dados não ficam em nossos servidores, não temos como acessá-los nem recuperá-los.</p>
+
+  <h2>8. Crianças e adolescentes</h2>
+  <p>O MultiFlow não é direcionado a menores de 13 anos e não coleta conscientemente dados de crianças.</p>
+
+  <h2>9. Seus direitos (LGPD)</h2>
+  <p>Você pode confirmar a existência de tratamento, acessar, corrigir, pedir a eliminação de dados e revogar o
+  consentimento a qualquer momento. Como os dados ficam no seu aparelho, você já os controla diretamente (editando ou
+  apagando no próprio app); para dúvidas ou pedidos, fale com a gente.</p>
+
+  <h2>10. Contato</h2>
+  <p>STARQ NET LTDA<br>
+  E-mail: <a href="mailto:privacidade@starqnet.com.br">privacidade@starqnet.com.br</a><br>
+  Suporte: <a href="https://suporte.starqnet.com.br/">suporte.starqnet.com.br</a><br>
+  Site: <a href="https://starqnet.com.br">starqnet.com.br</a></p>
+
+  <h2>11. Alterações</h2>
+  <p>Esta Política pode ser atualizada. Mudanças importantes serão avisadas no app ou nesta página, com a data no topo.</p>
+</main>
+<footer>
+  &copy; 2026 StarqNet — Todos os direitos reservados &nbsp;|&nbsp;
+  MultiFlow v1.0 &nbsp;|&nbsp; <a href="multiflow-termos.html">Termos de Uso</a>
+</footer>
+</body>
+</html>
